@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OWN CRM/ERP - Calculez vos économies</title>
+    <meta name="description" content="Découvrez OWN, le CRM/ERP sans abonnement mensuel par utilisateur. Comparez avec HubSpot Marketing Hub, Salesforce, Pipedrive, Odoo et calculez vos économies.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800;900&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="custom-cursor"></div>
+    <div class="noise-overlay"></div>
+
+    <header class="navbar">
+        <div class="logo">OWN_.</div>
+        <a href="https://own.rebeaumickael.fr" class="btn-primary magnetic" target="_blank" rel="noopener">Découvrir OWN</a>
+    </header>
+
+    <main id="smooth-wrapper">
+        <div id="smooth-content">
+            
+            <section class="hero">
+                <div class="hero-content">
+                    <h1 class="reveal-text">Arrêtez de payer <br><span class="gradient-text">par utilisateur.</span></h1>
+                    <p class="hero-sub reveal-fade">L'ère des abonnements infinis est révolue. OWN est le CRM/ERP puissant, moderne et sans coût par licence.</p>
+                    <div class="scroll-indicator reveal-fade">
+                        <span>Scrollez pour comparer</span>
+                        <div class="mouse">
+                            <div class="wheel"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-background">
+                    <div class="blob blob-1"></div>
+                    <div class="blob blob-2"></div>
+                </div>
+            </section>
+
+            <section class="ticker-section">
+                <div class="ticker-wrapper">
+                    <div class="ticker">
+                        <span>SALESFORCE: 175€/MOIS/USER (ENTERPRISE)</span>
+                        <span class="dot">•</span>
+                        <span>HUBSPOT MKT: 792€/MOIS (3 SIÈGES)</span>
+                        <span class="dot">•</span>
+                        <span>PIPEDRIVE: 59€/MOIS/USER (PREMIUM)</span>
+                        <span class="dot">•</span>
+                        <span>ODOO: ~31€/MOIS/USER (STANDARD)</span>
+                        <span class="dot">•</span>
+                        <span>SALESFORCE: 175€/MOIS/USER (ENTERPRISE)</span>
+                        <span class="dot">•</span>
+                        <span>HUBSPOT MKT: 792€/MOIS (3 SIÈGES)</span>
+                        <span class="dot">•</span>
+                        <span>PIPEDRIVE: 59€/MOIS/USER (PREMIUM)</span>
+                        <span class="dot">•</span>
+                        <span>ODOO: ~31€/MOIS/USER (STANDARD)</span>
+                        <span class="dot">•</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="simulator-section" id="simulator">
+                <div class="container">
+                    <div class="simulator-grid">
+                        <div class="simulator-text">
+                            <h2 class="section-title">Calculez l'hémorragie financière.</h2>
+                            <p class="section-desc">Entrez vos données actuelles et découvrez combien votre modèle d'abonnement SaaS vous coûte réellement sur le long terme.</p>
+                        </div>
+                        
+                        <div class="simulator-card glass-panel">
+                            <form id="roi-form">
+                                <div class="form-group">
+                                    <label for="users">Nombre d'utilisateurs</label>
+                                    <div class="range-wrapper">
+                                        <input type="range" id="users" min="1" max="100" value="10">
+                                        <span class="range-value" id="users-val">10</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="software">Votre CRM/ERP actuel</label>
+                                    <div class="custom-select">
+                                        <select id="software">
+                                            <option value="salesforce_starter">Salesforce (Suite Starter) ~25€</option>
+                                            <option value="salesforce_pro">Salesforce (Pro Suite) ~100€</option>
+                                            <option value="salesforce_ent" selected>Salesforce (Enterprise) ~175€</option>
+                                            <option value="salesforce_unlimited">Salesforce (Illimité) ~350€</option>
+                                            <option value="hubspot_pro">HubSpot Marketing Hub Pro ~792€/mois (3 sièges)</option>
+                                            <option value="hubspot_ent">HubSpot Marketing Hub Ent. ~3530€/mois (5 sièges)</option>
+                                            <option value="odoo">Odoo (Standard) ~31€/user/mois</option>
+                                            <option value="odoo_custom">Odoo (Personnalisé) ~61€/user/mois</option>
+                                            <option value="pipedrive_lite">Pipedrive (Lite) ~14€</option>
+                                            <option value="pipedrive_growth">Pipedrive (Growth) ~39€</option>
+                                            <option value="pipedrive_premium">Pipedrive (Premium) ~59€</option>
+                                            <option value="pipedrive_ultimate">Pipedrive (Ultimate) ~79€</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="years">Période de projection (Années)</label>
+                                    <div class="range-wrapper">
+                                        <input type="range" id="years" min="1" max="10" value="3">
+                                        <span class="range-value" id="years-val">3 ans</span>
+                                    </div>
+                                </div>
+                            </form>
+
+                            <div class="results-panel">
+                                <div class="result-item old-way">
+                                    <span>Coût SaaS Classique</span>
+                                    <h3 id="saas-cost">0 €</h3>
+                                </div>
+                                <div class="result-item new-way">
+                                    <span>Coût OWN (Full Edition)</span>
+                                    <h3>6 000 € <span class="one-time">Une seule fois</span></h3>
+                                </div>
+                                <div class="divider"></div>
+                                <div class="result-item savings">
+                                    <span>Vos Économies</span>
+                                    <h2 id="total-savings" class="gradient-text">0 €</h2>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="comparison-section">
+                <div class="container">
+                    <h2 class="section-title text-center">La différence est structurelle.</h2>
+                    <div class="table-responsive">
+                        <table class="comparison-table">
+                            <thead>
+                                <tr>
+                                    <th>Fonctionnalité</th>
+                                    <th>Salesforce</th>
+                                    <th>HubSpot</th>
+                                    <th>Odoo</th>
+                                    <th class="highlight-col">OWN</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Modèle de Prix</td>
+                                    <td>Abonnement / User</td>
+                                    <td>Abonnement / User</td>
+                                    <td>Abonnement / User</td>
+                                    <td class="highlight-col"><strong>Licence Unique</strong></td>
+                                </tr>
+                                <tr>
+                                    <td>Coût par Utilisateur</td>
+                                    <td>~25€ à 350€ / mois (Sales Cloud, fact. annuelle)</td>
+                                    <td>Marketing Hub : dès 9€/lic. à 3530€/mois (sièges inclus)</td>
+                                    <td>Standard ~31€ / user / mois (tarifs en USD sur odoo.com)</td>
+                                    <td class="highlight-col gradient-text"><strong>0 €</strong></td>
+                                </tr>
+                                <tr>
+                                    <td>Hébergement</td>
+                                    <td>SaaS (Cloud Américain)</td>
+                                    <td>SaaS (Cloud Américain)</td>
+                                    <td>Cloud ou On-Premise</td>
+                                    <td class="highlight-col">Cloud FR ou On-Premise (Docker)</td>
+                                </tr>
+                                <tr>
+                                    <td>Automatisation (Workflows)</td>
+                                    <td>Oui (Coûteux)</td>
+                                    <td>Oui (Pro/Ent)</td>
+                                    <td>Oui</td>
+                                    <td class="highlight-col">Inclus (Serveur n8n)</td>
+                                </tr>
+                                <tr>
+                                    <td>Intégration IA (LLMs)</td>
+                                    <td>Einstein (Payant)</td>
+                                    <td>HubSpot AI</td>
+                                    <td>Limité</td>
+                                    <td class="highlight-col">Inclus (Serveur MCP)</td>
+                                </tr>
+                                <tr>
+                                    <td>Code Propriété / Accès</td>
+                                    <td>Fermé</td>
+                                    <td>Fermé</td>
+                                    <td>Open Core</td>
+                                    <td class="highlight-col">Accessible (API Ouverte)</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <section class="cta-section">
+                <div class="cta-content">
+                    <h2 class="reveal-text">Prêt à reprendre le contrôle ?</h2>
+                    <p class="reveal-fade">Déployez votre propre infrastructure avec OWN, réduisez vos coûts fixes et intégrez l'IA au cœur de vos processus métier.</p>
+                    <a href="https://own.rebeaumickael.fr" class="btn-primary magnetic hover-glow" target="_blank" rel="noopener">
+                        <span>Découvrir l'offre OWN</span>
+                    </a>
+                </div>
+                <div class="bg-glow"></div>
+            </section>
+
+            <footer class="footer">
+                <div class="container">
+                    <p>&copy; 2026 OWN. Tous droits réservés. Produit conçu par Mickael Rébeau.</p>
+                </div>
+            </footer>
+        </div>
+    </main>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <!-- Lenis for smooth scroll -->
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.39/dist/lenis.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
